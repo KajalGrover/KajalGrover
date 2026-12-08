@@ -12,7 +12,7 @@
 - 🎓 B.Tech CSE (AI/ML) — Lateral Entry, Trinity Institute of Innovations in Professional Studies (TIIPS), GGSIPU
 - 💼 Currently **Associate Consultant Intern (Data Analyst)** at **Chiacon Consultants Pvt. Ltd.**, working on Power BI dashboards
 - 🏆 **2x Hackathon Winner**
-- 🎖️ **Felicitated by CM of Delhi** at **Delhi Next: Code, Create & Change — Summer Camp 2.0**, as part of Team **HRMS Solution** (Top 60 selection) for **Nagar Setu** — a unified digital HRMS for MCD
+- 🎖️ **Felicitated the CM of Delhi** at **Delhi Next: Code, Create & Change — Summer Camp 2.0**, as part of Team **HRMS Solution** (Top 60 selection) for **Nagar Setu** — a unified digital HRMS for MCD
 - 🧠 Currently learning: **DSA** & **Data Science**
 - 📊 Skilled in: **Excel • SQL • Power BI • Python (basics)**
 - 🌱 Working towards **GATE DA 2027** and a Data Analyst career
